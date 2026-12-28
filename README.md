@@ -46,6 +46,8 @@ Claude.ai 提供了导出全部历史对话的功能。万一账号出问题，�
 
 > 💡 正因如此，**平时养成定期备份的习惯非常重要**——封号后再导出虽然可行，但事先有备份会让你更安心。
 
+> **隐私提示**：如果还要[申请订阅退款](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan)，请把聊天导出包和账单材料分开保存。核对账期时用收据、停用通知和客服回复即可，不要把整份聊天记录发给第三方。需要示例时可直接阅读[社区整理的材料清单和英文模板](https://github.com/thkbaldpsychologist/claude-survival-kit/blob/main/skills/claude-chargeback/SKILL.md)，无需上传导出包。
+
 ## 🚀 使用方法
 
 1. 下载本仓库的 `claude-export-viewer.html`（或点击右上角 **Code → Download ZIP**）
